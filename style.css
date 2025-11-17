@@ -1,0 +1,19 @@
+.job-card{
+    border: 1px solid #ccc;
+    padding: 16px;
+    margin: 16px 0;
+    border-radius: 8px;
+    background:linear-gradient(180deg,#38446b 0%, #8d9dae 60%);
+}
+
+#container1{
+    border: #091330 solid;
+    margin: 100px;
+    padding: 80px;
+    height: 180px;
+    width: 500px;
+    background-image: url(handsome-businessman-black-suit-holding-magnifying-glass-smiling-found-something-standing-aga.jpg);
+    background-size: 120%;
+    margin-left: 250px;
+}
+
